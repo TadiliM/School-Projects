@@ -1,1 +1,1 @@
-# School-Projects
+# Personal-Projects
